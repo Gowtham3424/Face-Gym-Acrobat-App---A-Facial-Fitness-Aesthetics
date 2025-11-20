@@ -1,0 +1,8 @@
+{
+  "name": "FaceGym Acrobat: Facial Fitness & Aesthetics",
+  "description": "A high-performance facial fitness application combining AI analysis, generated diet plans, and creative visualization tools. Features face analysis, Veo video generation for workout simulations, and Gemini-powered coaching.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
